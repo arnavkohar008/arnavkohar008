@@ -1,4 +1,4 @@
-# About Me:
+# About Me :
 👨‍💻 B.Tech CSE student who loves turning ideas into working software<br>🛠️ I work with Python, Java, JavaScript, HTML and CSS<br>🤖 Exploring how AI and prompt engineering can make tools genuinely useful for real people<br>🚀 I learn best by building hands-on<br>🤝 Open to collaborating on projects, hackathons, and open-source work
 
 
